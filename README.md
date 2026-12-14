@@ -1,4 +1,4 @@
-# SAFAL College Café — menu to WhatsApp
+# SAFAL · NSUT Café — menu to WhatsApp
 
 A calm, mobile-friendly QR menu. Customers browse dishes, build a cart and open WhatsApp with a prepared message to the café. They review and tap Send. There are no table numbers, checkout, customer order records, order history, receipts or kitchen dashboard in this app.
 
@@ -31,3 +31,5 @@ Hosted preview is owner-private. Public access must be explicitly enabled before
 External services: Sites (hosting/authentication/settings), Unsplash (sample photos), Google Fonts (typography), qrserver.com (menu QR), WhatsApp (customer messaging). The original schema includes an unused prototype order table; this app has no code path that reads or writes it.
 
 The simplified interface has no search, category filters, promotional hero, separate settings screens, WhatsApp test tool or clear-cart button. Quantity controls remove individual items. Admin contains prices, availability, the WhatsApp number and QR printing in one screen.
+
+Campus styling uses a compact NSUT café heading, navy type and a warm red accent. The large promotional banner/image, table selection and My orders are absent.
