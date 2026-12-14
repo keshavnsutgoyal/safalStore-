@@ -1,7 +1,18 @@
 # SAFAL College Café
 
-A responsive, buildless QR café ordering prototype. Serve `dist/` with any static server.
+A responsive café app served by a Cloudflare Worker with shared D1 storage.
 
-Includes sample menu search, categories, vegetarian filtering, cart, table QR codes, kitchen notes, demo checkout, printable sample receipts, WhatsApp drafts and local browser order history.
+## Features
+Searchable menu, categories, vegetarian filtering, cart, table-specific QR codes, kitchen notes, server-priced pay-at-counter orders, order status, printable bills, WhatsApp order drafts and an owner dashboard.
 
-Before taking customer orders: replace sample content, connect durable order storage and a secured kitchen dashboard, configure a shared WhatsApp business number, and integrate a real payment provider with server-verified webhooks. Configure applicable taxes and invoice details. Current payments are simulations; no kitchen receives orders. Settings are local to each browser. QR images use qrserver.com; food photos use Unsplash. Hosted preview is private and needs public access before customers can scan table QR codes.
+## Change prices
+Open **Café owner → Manage menu & prices**, enter a rupee price, choose availability and press **Save**. The server permits changes only when the Sites-authenticated email matches the `ADMIN_EMAIL` environment variable. The configured placeholder is `nsutsafal@gmail.com`; no Gmail account was created or verified. Replace it with the actual owner's login email before operating. Old bills keep original item names and prices.
+
+## Build and validation
+`npm run build` embeds the web assets into `dist/server/index.js`. `npm test` verifies API authorization, cross-origin rejection, server-calculated totals, receipt access and invalid baskets. Tables are declared in `drizzle/0000_cafe.sql`; Sites provisions D1 and applies migrations on deployment. No npm dependencies are required.
+
+## Operating limits
+Online payments are not connected. Orders are unpaid and settled at the counter; bills are not tax invoices. Replace sample menu, prices, photos and sample 5% tax before use. WhatsApp currently opens a customer-reviewed message, not automatic Business API notifications. Add verified payment webhooks for online payments. Settings are shared in D1; order receipt tokens are kept in the customer browser. A lost browser loses access to that customer's receipt history; the owner retains order access. The dashboard lists the latest 100 orders. Review privacy/retention and abuse protection before opening the café to public traffic. No security audit has been performed.
+
+## External services
+Sites supplies authentication and hosting. Unsplash supplies sample food photos; Google Fonts supplies fonts; qrserver.com creates table QR images. Preview is private. Public audience must be explicitly enabled before distributing customer QR codes.
