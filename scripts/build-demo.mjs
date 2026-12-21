@@ -1,10 +1,8 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 let html=readFileSync('web/index.html','utf8'),css=readFileSync('web/style.css','utf8'),js=readFileSync('web/app.js','utf8');
 js=js.split('\n').map(line=>line.startsWith('async function request(')?'async function request(path,options={}){return demoRequest(path,options)}':line.startsWith('function menuURL(')?"function menuURL(){return 'https://safal-menu-keshav.harmoniousgem2.chatgpt.site/'}":line).join('\n');
-js=js.replace('You are signed in as the authorised owner.','Demo admin mode. Menu changes stay in this browser.');
-html=html.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'\n.demo-banner{padding:12px 5%;background:#164d39;color:white;display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:13px;line-height:1.5}.demo-banner button{background:white;border:0;border-radius:5px;padding:7px 12px;color:#164d39;white-space:nowrap}@media print{.demo-banner{display:none}}</style>');
-html=html.replace('href="./"','href="#"');
-html=html.replace('<body>','<body><div class="demo-banner"><span><strong>Interactive demo</strong> · Menu edits are local. WhatsApp opens a real message draft.</span><button onclick="openAdmin()">Try admin panel</button></div>');
-const script=readFileSync('scripts/demo-adapter.js','utf8')+'\n'+js;
-html=html.replace('<script src="app.js"></script>','<script>'+script.replaceAll('</script','<\\/script')+'</script>');
-mkdirSync('../artifacts',{recursive:true});writeFileSync('../artifacts/safal-cafe-demo.html',html);
+js=js.replace('Enter your admin email and password.','Demo email: demo@safal.local · Password: campus-demo-2026. Demo changes stay in this browser.');
+html=html.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'\n.demo-banner{padding:12px 5%;background:#253a58;color:white;display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:13px;line-height:1.5}.demo-banner button{background:white;border:0;border-radius:5px;padding:7px 12px;color:#253a58;white-space:nowrap}@media print{.demo-banner{display:none}}</style>');
+html=html.replace('href="./"','href="#"').replace('<body>','<body><div class="demo-banner"><span><strong>Interactive demo</strong> · Menu edits stay on this device. WhatsApp opens a real draft.</span><button onclick="openAdmin()">Try admin</button></div>');
+const script='const DEMO_MENU='+readFileSync('data/menu.json','utf8')+';\n'+readFileSync('scripts/demo-adapter.js','utf8')+'\n'+js;
+html=html.replace('<script src="app.js"></script>','<script>'+script.replaceAll('</script','<\\/script')+'</script>');mkdirSync('../artifacts',{recursive:true});writeFileSync('../artifacts/safal-cafe-demo.html',html);

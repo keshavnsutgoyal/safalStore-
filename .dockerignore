@@ -1,0 +1,6 @@
+.env
+.git
+data/mongo
+data/safal.db
+backend/build
+backend/.gradle

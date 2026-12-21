@@ -1,1 +1,1 @@
-{"version": "7", "dialect": "sqlite", "entries": [{"idx": 0, "version": "6", "when": 1797269400000, "tag": "0000_cafe", "breakpoints": true}]}
+{"version": "7", "dialect": "sqlite", "entries": [{"idx": 0, "version": "6", "when": 1797269400000, "tag": "0000_cafe", "breakpoints": true}, {"idx": 1, "version": "6", "when": 1797272000000, "tag": "0001_menu_and_admin", "breakpoints": true}]}

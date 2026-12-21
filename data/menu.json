@@ -1,0 +1,1861 @@
+[
+  {
+    "id": 101,
+    "name": "Normal Maggi",
+    "category": "Food",
+    "group": "Maggi",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 40
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 102,
+    "name": "Masala Maggi",
+    "category": "Food",
+    "group": "Maggi",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 103,
+    "name": "Cheese Maggi",
+    "category": "Food",
+    "group": "Maggi",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 104,
+    "name": "Vegetable Maggi",
+    "category": "Food",
+    "group": "Maggi",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 105,
+    "name": "Atta Maggi",
+    "category": "Food",
+    "group": "Maggi",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 60
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 106,
+    "name": "Atta Masala Maggi",
+    "category": "Food",
+    "group": "Maggi",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 107,
+    "name": "Atta Cheese Maggi",
+    "category": "Food",
+    "group": "Maggi",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 108,
+    "name": "Aloo Puri",
+    "category": "Food",
+    "group": "Puri & sides",
+    "portion": "5 puri",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 109,
+    "name": "Chole Puri",
+    "category": "Food",
+    "group": "Puri & sides",
+    "portion": "5 puri",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 60
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 110,
+    "name": "Aloo + Chole + Puri",
+    "category": "Food",
+    "group": "Puri & sides",
+    "portion": "5 puri",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 111,
+    "name": "Boondi Raita",
+    "category": "Food",
+    "group": "Puri & sides",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 20
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 112,
+    "name": "Masala Pasta",
+    "category": "Food",
+    "group": "Pasta",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/pasta.jpg"
+  },
+  {
+    "id": 113,
+    "name": "Cheese Pasta",
+    "category": "Food",
+    "group": "Pasta",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/pasta.jpg"
+  },
+  {
+    "id": 114,
+    "name": "Butter Masala Pasta",
+    "category": "Food",
+    "group": "Pasta",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/pasta.jpg"
+  },
+  {
+    "id": 115,
+    "name": "Red Sauce Pasta",
+    "category": "Food",
+    "group": "Pasta",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/pasta.jpg"
+  },
+  {
+    "id": 116,
+    "name": "White Sauce Cheese Pasta",
+    "category": "Food",
+    "group": "Pasta",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 110
+      }
+    ],
+    "image": "/images/pasta.jpg"
+  },
+  {
+    "id": 117,
+    "name": "Normal Grill Sandwich",
+    "category": "Food",
+    "group": "Sandwiches",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/sandwich.jpg"
+  },
+  {
+    "id": 118,
+    "name": "Paneer Sandwich",
+    "category": "Food",
+    "group": "Sandwiches",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 60
+      }
+    ],
+    "image": "/images/sandwich.jpg"
+  },
+  {
+    "id": 119,
+    "name": "Veg Grill Cheese Sandwich",
+    "category": "Food",
+    "group": "Sandwiches",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/sandwich.jpg"
+  },
+  {
+    "id": 120,
+    "name": "Veg Grill Cheese Sandwich Peri Peri",
+    "category": "Food",
+    "group": "Sandwiches",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/sandwich.jpg"
+  },
+  {
+    "id": 121,
+    "name": "Veg Grill Tandoori Cheese Sauce Sandwich",
+    "category": "Food",
+    "group": "Sandwiches",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/sandwich.jpg"
+  },
+  {
+    "id": 122,
+    "name": "Chilli Potato",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/chilli-potato.jpg"
+  },
+  {
+    "id": 123,
+    "name": "Chilli Honey Potato",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 120
+      }
+    ],
+    "image": "/images/chilli-potato.jpg"
+  },
+  {
+    "id": 124,
+    "name": "Veg Momos",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "8 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/momos.jpg"
+  },
+  {
+    "id": 125,
+    "name": "Soyabin Momos",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "8 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/momos.jpg"
+  },
+  {
+    "id": 126,
+    "name": "Paneer Momos",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "8 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/momos.jpg"
+  },
+  {
+    "id": 127,
+    "name": "Veg Gravy Momos",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "8 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/momos.jpg"
+  },
+  {
+    "id": 128,
+    "name": "Paneer Gravy Momos",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "8 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 120
+      }
+    ],
+    "image": "/images/momos.jpg"
+  },
+  {
+    "id": 129,
+    "name": "Veg Kurkure Momos",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "8 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 120
+      }
+    ],
+    "image": "/images/momos.jpg"
+  },
+  {
+    "id": 130,
+    "name": "Veg Paneer Kurkure Momos",
+    "category": "Food",
+    "group": "Potato & momos",
+    "portion": "8 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 140
+      }
+    ],
+    "image": "/images/momos.jpg"
+  },
+  {
+    "id": 131,
+    "name": "Normal Veg Burger",
+    "category": "Food",
+    "group": "Burgers",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/burger.jpg"
+  },
+  {
+    "id": 132,
+    "name": "Classic Burger",
+    "category": "Food",
+    "group": "Burgers",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/burger.jpg"
+  },
+  {
+    "id": 133,
+    "name": "Double Tikki Burger",
+    "category": "Food",
+    "group": "Burgers",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/burger.jpg"
+  },
+  {
+    "id": 134,
+    "name": "Cheese Burger",
+    "category": "Food",
+    "group": "Burgers",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/burger.jpg"
+  },
+  {
+    "id": 135,
+    "name": "Double Cheese Burger",
+    "category": "Food",
+    "group": "Burgers",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 120
+      }
+    ],
+    "image": "/images/burger.jpg"
+  },
+  {
+    "id": 136,
+    "name": "Veg Noodles",
+    "category": "Food",
+    "group": "Noodles",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/noodles.jpg"
+  },
+  {
+    "id": 137,
+    "name": "Veg Paneer Noodles",
+    "category": "Food",
+    "group": "Noodles",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/noodles.jpg"
+  },
+  {
+    "id": 138,
+    "name": "Chilli Garlic Noodles",
+    "category": "Food",
+    "group": "Noodles",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/noodles.jpg"
+  },
+  {
+    "id": 139,
+    "name": "Singapuri Noodles",
+    "category": "Food",
+    "group": "Noodles",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/noodles.jpg"
+  },
+  {
+    "id": 140,
+    "name": "Spring Roll",
+    "category": "Food",
+    "group": "Noodles",
+    "portion": "2 pieces",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 141,
+    "name": "Normal French Fries",
+    "category": "Food",
+    "group": "Fries",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 142,
+    "name": "Masala French Fries",
+    "category": "Food",
+    "group": "Fries",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 143,
+    "name": "Peri Peri Masala Fries",
+    "category": "Food",
+    "group": "Fries",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 144,
+    "name": "Cheese French Fries",
+    "category": "Food",
+    "group": "Fries",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 120
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 145,
+    "name": "Chole Samosa",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 146,
+    "name": "Tikki Chole",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 60
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 147,
+    "name": "Poha",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 148,
+    "name": "Salted Peanut Chaat",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 40
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 149,
+    "name": "Sweet Corn Chaat",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 40
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 150,
+    "name": "Sweet Corn Butter Masala Chaat",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 151,
+    "name": "Aloo Paratha",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 60
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 152,
+    "name": "Aloo Pyaaz Paratha",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 153,
+    "name": "Paneer Paratha",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 154,
+    "name": "Paneer Pyaaz Paratha",
+    "category": "Food",
+    "group": "Chaat & paratha",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 155,
+    "name": "Veg Kabab",
+    "category": "Food",
+    "group": "SAFAL specials",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 156,
+    "name": "Pizza Pockets",
+    "category": "Food",
+    "group": "SAFAL specials",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 90
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 157,
+    "name": "Jalapeno Cheese Pops",
+    "category": "Food",
+    "group": "SAFAL specials",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 100
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 158,
+    "name": "Crispy Veggie Bite",
+    "category": "Food",
+    "group": "SAFAL specials",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 159,
+    "name": "Veggie Stick",
+    "category": "Food",
+    "group": "SAFAL specials",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 160,
+    "name": "Chilli Garlic Nuggets",
+    "category": "Food",
+    "group": "SAFAL specials",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 80
+      }
+    ],
+    "image": "/images/fries.jpg"
+  },
+  {
+    "id": 161,
+    "name": "Normal Yippee Noodles",
+    "category": "Food",
+    "group": "Yippee noodles",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 40
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 162,
+    "name": "Masala Yippee Noodles",
+    "category": "Food",
+    "group": "Yippee noodles",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 163,
+    "name": "Yippee Cheese Noodles",
+    "category": "Food",
+    "group": "Yippee noodles",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 70
+      }
+    ],
+    "image": "/images/maggi.jpg"
+  },
+  {
+    "id": 164,
+    "name": "Special Tea",
+    "category": "Drinks",
+    "group": "Tea & coffee",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 15
+      }
+    ],
+    "image": "/images/coffee.jpg"
+  },
+  {
+    "id": 165,
+    "name": "Masala Tea",
+    "category": "Drinks",
+    "group": "Tea & coffee",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 20
+      }
+    ],
+    "image": "/images/coffee.jpg"
+  },
+  {
+    "id": 166,
+    "name": "Lemon Tea",
+    "category": "Drinks",
+    "group": "Tea & coffee",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 20
+      }
+    ],
+    "image": "/images/coffee.jpg"
+  },
+  {
+    "id": 167,
+    "name": "Black Tea",
+    "category": "Drinks",
+    "group": "Tea & coffee",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 15
+      }
+    ],
+    "image": "/images/coffee.jpg"
+  },
+  {
+    "id": 168,
+    "name": "Hot Coffee",
+    "category": "Drinks",
+    "group": "Tea & coffee",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 25
+      }
+    ],
+    "image": "/images/coffee.jpg"
+  },
+  {
+    "id": 169,
+    "name": "Cold Coffee",
+    "category": "Drinks",
+    "group": "Tea & coffee",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 50
+      }
+    ],
+    "image": "/images/coffee.jpg"
+  },
+  {
+    "id": 170,
+    "name": "Ganna Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 30
+      },
+      {
+        "label": "Medium",
+        "price": 40
+      },
+      {
+        "label": "Large",
+        "price": 50
+      },
+      {
+        "label": "Extra large",
+        "price": 60
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 171,
+    "name": "Mausami Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 40
+      },
+      {
+        "label": "Medium",
+        "price": 50
+      },
+      {
+        "label": "Large",
+        "price": 60
+      },
+      {
+        "label": "Extra large",
+        "price": 70
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 172,
+    "name": "Orange Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 173,
+    "name": "Pineapple Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 174,
+    "name": "Mix Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 175,
+    "name": "Watermelon Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 70
+      },
+      {
+        "label": "Large",
+        "price": 80
+      },
+      {
+        "label": "Extra large",
+        "price": 100
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 176,
+    "name": "Anaar Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 80
+      },
+      {
+        "label": "Medium",
+        "price": 100
+      },
+      {
+        "label": "Large",
+        "price": 120
+      },
+      {
+        "label": "Extra large",
+        "price": 140
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 177,
+    "name": "Apple Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 80
+      },
+      {
+        "label": "Medium",
+        "price": 100
+      },
+      {
+        "label": "Large",
+        "price": 120
+      },
+      {
+        "label": "Extra large",
+        "price": 150
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 178,
+    "name": "Vegetable Juice",
+    "category": "Drinks",
+    "group": "Juices",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 40
+      },
+      {
+        "label": "Medium",
+        "price": 50
+      },
+      {
+        "label": "Large",
+        "price": 60
+      },
+      {
+        "label": "Extra large",
+        "price": 70
+      }
+    ],
+    "image": "/images/juice.jpg"
+  },
+  {
+    "id": 179,
+    "name": "Mango Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 180,
+    "name": "Banana Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 181,
+    "name": "Strawberry Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 182,
+    "name": "Butterscotch Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 183,
+    "name": "Vanilla Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 80
+      },
+      {
+        "label": "Large",
+        "price": 100
+      },
+      {
+        "label": "Extra large",
+        "price": 120
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 184,
+    "name": "Pineapple Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 185,
+    "name": "Oreo Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      },
+      {
+        "label": "Extra large",
+        "price": 80
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 186,
+    "name": "Blueberry Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 70
+      },
+      {
+        "label": "Medium",
+        "price": 80
+      },
+      {
+        "label": "Large",
+        "price": 90
+      },
+      {
+        "label": "Extra large",
+        "price": 100
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 187,
+    "name": "Paan Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 70
+      },
+      {
+        "label": "Large",
+        "price": 80
+      },
+      {
+        "label": "Extra large",
+        "price": 100
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 188,
+    "name": "Litchi Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 80
+      },
+      {
+        "label": "Large",
+        "price": 100
+      },
+      {
+        "label": "Extra large",
+        "price": 120
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 189,
+    "name": "Chocolate Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 80
+      },
+      {
+        "label": "Large",
+        "price": 100
+      },
+      {
+        "label": "Extra large",
+        "price": 120
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 190,
+    "name": "Khajur Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 80
+      },
+      {
+        "label": "Medium",
+        "price": 100
+      },
+      {
+        "label": "Large",
+        "price": 140
+      },
+      {
+        "label": "Extra large",
+        "price": 150
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 191,
+    "name": "Kesar Pista Shake",
+    "category": "Drinks",
+    "group": "Shakes",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 70
+      },
+      {
+        "label": "Medium",
+        "price": 100
+      },
+      {
+        "label": "Large",
+        "price": 140
+      },
+      {
+        "label": "Extra large",
+        "price": 150
+      }
+    ],
+    "image": "/images/shake.jpg"
+  },
+  {
+    "id": 192,
+    "name": "Lemon Soda with Mint",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 193,
+    "name": "Virgin Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 40
+      },
+      {
+        "label": "Medium",
+        "price": 50
+      },
+      {
+        "label": "Large",
+        "price": 60
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 194,
+    "name": "Lychee Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 195,
+    "name": "Dark Grape Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 70
+      },
+      {
+        "label": "Large",
+        "price": 80
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 196,
+    "name": "Guava Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 197,
+    "name": "Kiwi Mint Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 70
+      },
+      {
+        "label": "Large",
+        "price": 80
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 198,
+    "name": "Orange Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 199,
+    "name": "Watermelon Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 50
+      },
+      {
+        "label": "Medium",
+        "price": 60
+      },
+      {
+        "label": "Large",
+        "price": 70
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 200,
+    "name": "Blueberry Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 70
+      },
+      {
+        "label": "Large",
+        "price": 80
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  },
+  {
+    "id": 201,
+    "name": "Pomegranate Mojito",
+    "category": "Mojitos",
+    "group": "Mojitos",
+    "portion": "",
+    "available": true,
+    "variants": [
+      {
+        "label": "Small",
+        "price": 60
+      },
+      {
+        "label": "Medium",
+        "price": 70
+      },
+      {
+        "label": "Large",
+        "price": 80
+      }
+    ],
+    "image": "/images/mojito.jpg"
+  }
+]

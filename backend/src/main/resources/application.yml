@@ -1,0 +1,20 @@
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+
+spring:
+  config:
+    import: optional:file:.env[.properties],optional:file:../.env[.properties],optional:file:safal-menu/.env[.properties]
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://127.0.0.1:27017/safal_cafe}
+  web:
+    resources:
+      static-locations: file:../web/,file:web/,file:safal-menu/web/
+
+safal:
+  admin-email: ${ADMIN_EMAIL:adminsafalnsut@gmail.com}
+  admin-password: ${ADMIN_PASSWORD:123456789101112}
+  auth-secret: ${AUTH_SECRET:}
+  business-phone: ${BUSINESS_PHONE:919548844115}
+  menu-file: ${MENU_FILE:../data/menu.json}
