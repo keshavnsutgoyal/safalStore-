@@ -155,6 +155,8 @@ public class MenuController {
     }
     if (n.contains("hot coffee")) return "/images/hot-coffee.jpg";
     if (n.contains("coffee")) return "/images/coffee.jpg";
+    if (n.contains("lemon tea")) return "/images/lemon-tea.jpg";
+    if (n.contains("black tea")) return "/images/black-tea.jpg";
     if (n.contains("tea") || n.contains("chai")) return "/images/chai.jpg";
     if (n.contains("raita")) return "/images/raita.jpg";
     if (n.contains("puri")) return "/images/puri.jpg";

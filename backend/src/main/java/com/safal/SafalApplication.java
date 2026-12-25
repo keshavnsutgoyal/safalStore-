@@ -22,6 +22,7 @@ public class SafalApplication {
   private static final Set<String> OLD_GENERIC_IMAGES = Set.of(
       "/images/fries.jpg",
       "/images/coffee.jpg",
+      "/images/chai.jpg",
       "/images/pasta.jpg",
       "/images/juice.jpg",
       "/images/shake.jpg",
