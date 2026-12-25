@@ -135,18 +135,47 @@ public class MenuController {
       return requested.trim();
     }
     String n = name.toLowerCase(), g = group == null ? "" : group;
-    if ("Mojitos".equals(cat) || n.contains("mojito") || n.contains("soda")) return "/images/mojito.jpg";
-    if ("Shakes".equals(g) || n.contains("shake")) return "/images/shake.jpg";
-    if ("Juices".equals(g) || n.contains("juice")) return "/images/juice.jpg";
-    if ("Tea & coffee".equals(g) || n.contains("coffee") || n.contains("tea") || n.contains("chai")) return "/images/coffee.jpg";
+    if ("Mojitos".equals(cat) || n.contains("mojito") || n.contains("soda")) {
+      if (n.contains("watermelon")) return "/images/watermelon-juice.jpg";
+      if (n.contains("pomegranate") || n.contains("anaar")) return "/images/red-juice.jpg";
+      if (n.contains("kiwi")) return "/images/green-juice.jpg";
+      return "/images/mojito.jpg";
+    }
+    if ("Shakes".equals(g) || n.contains("shake")) {
+      if (n.contains("strawberry") || n.contains("litchi") || n.contains("blueberry") || n.contains("paan")) {
+        return "/images/fruit-shake.jpg";
+      }
+      return "/images/shake.jpg";
+    }
+    if ("Juices".equals(g) || n.contains("juice")) {
+      if (n.contains("ganna") || n.contains("sugarcane")) return "/images/green-juice.jpg";
+      if (n.contains("watermelon")) return "/images/watermelon-juice.jpg";
+      if (n.contains("anaar") || n.contains("pomegranate") || n.contains("apple")) return "/images/red-juice.jpg";
+      return "/images/juice.jpg";
+    }
+    if (n.contains("hot coffee")) return "/images/hot-coffee.jpg";
+    if (n.contains("coffee")) return "/images/coffee.jpg";
+    if (n.contains("tea") || n.contains("chai")) return "/images/chai.jpg";
+    if (n.contains("raita")) return "/images/raita.jpg";
+    if (n.contains("puri")) return "/images/puri.jpg";
+    if (n.contains("paratha")) return "/images/paratha.jpg";
+    if (n.contains("poha")) return "/images/poha.jpg";
+    if (n.contains("samosa")) return "/images/samosa-chaat.jpg";
+    if (n.contains("tikki")) return "/images/tikki-chole.jpg";
+    if (n.contains("corn") || n.contains("peanut") || n.contains("chaat")) return "/images/corn-chaat.jpg";
+    if (n.contains("spring roll")) return "/images/spring-roll.jpg";
+    if ("SAFAL specials".equals(g) || n.contains("kabab") || n.contains("nugget") || n.contains("pocket") || n.contains("pop") || n.contains("bite") || n.contains("stick")) return "/images/snacks.jpg";
     if ("Maggi".equals(g) || "Yippee noodles".equals(g) || n.contains("maggi") || n.contains("yippee")) return "/images/maggi.jpg";
-    if ("Pasta".equals(g) || n.contains("pasta")) return "/images/pasta.jpg";
+    if ("Pasta".equals(g) || n.contains("pasta")) {
+      return (n.contains("white") || n.contains("cheese pasta")) ? "/images/white-pasta.jpg" : "/images/pasta.jpg";
+    }
     if ("Sandwiches".equals(g) || n.contains("sandwich")) return "/images/sandwich.jpg";
     if (n.contains("momo")) return "/images/momos.jpg";
     if (n.contains("potato")) return "/images/chilli-potato.jpg";
     if ("Burgers".equals(g) || n.contains("burger")) return "/images/burger.jpg";
     if (n.contains("noodle")) return "/images/noodles.jpg";
-    return "/images/fries.jpg";
+    if (n.contains("fries") || n.contains("fry")) return "/images/fries.jpg";
+    return "/images/snacks.jpg";
   }
 
   private static String defaultGroup(String category) {

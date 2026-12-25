@@ -117,7 +117,7 @@
         "price": 50
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/puri.jpg"
   },
   {
     "id": 109,
@@ -132,7 +132,7 @@
         "price": 60
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/puri.jpg"
   },
   {
     "id": 110,
@@ -147,7 +147,7 @@
         "price": 70
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/puri.jpg"
   },
   {
     "id": 111,
@@ -162,7 +162,7 @@
         "price": 20
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/raita.jpg"
   },
   {
     "id": 112,
@@ -192,7 +192,7 @@
         "price": 90
       }
     ],
-    "image": "/images/pasta.jpg"
+    "image": "/images/white-pasta.jpg"
   },
   {
     "id": 114,
@@ -237,7 +237,7 @@
         "price": 110
       }
     ],
-    "image": "/images/pasta.jpg"
+    "image": "/images/white-pasta.jpg"
   },
   {
     "id": 117,
@@ -597,7 +597,7 @@
         "price": 80
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/spring-roll.jpg"
   },
   {
     "id": 141,
@@ -672,7 +672,7 @@
         "price": 50
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/samosa-chaat.jpg"
   },
   {
     "id": 146,
@@ -687,7 +687,7 @@
         "price": 60
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/tikki-chole.jpg"
   },
   {
     "id": 147,
@@ -702,7 +702,7 @@
         "price": 50
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/poha.jpg"
   },
   {
     "id": 148,
@@ -717,7 +717,7 @@
         "price": 40
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/corn-chaat.jpg"
   },
   {
     "id": 149,
@@ -732,7 +732,7 @@
         "price": 40
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/corn-chaat.jpg"
   },
   {
     "id": 150,
@@ -747,7 +747,7 @@
         "price": 50
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/corn-chaat.jpg"
   },
   {
     "id": 151,
@@ -762,7 +762,7 @@
         "price": 60
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/paratha.jpg"
   },
   {
     "id": 152,
@@ -777,7 +777,7 @@
         "price": 70
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/paratha.jpg"
   },
   {
     "id": 153,
@@ -792,7 +792,7 @@
         "price": 90
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/paratha.jpg"
   },
   {
     "id": 154,
@@ -807,7 +807,7 @@
         "price": 100
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/paratha.jpg"
   },
   {
     "id": 155,
@@ -822,7 +822,7 @@
         "price": 80
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/snacks.jpg"
   },
   {
     "id": 156,
@@ -837,7 +837,7 @@
         "price": 90
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/snacks.jpg"
   },
   {
     "id": 157,
@@ -852,7 +852,7 @@
         "price": 100
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/snacks.jpg"
   },
   {
     "id": 158,
@@ -867,7 +867,7 @@
         "price": 70
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/snacks.jpg"
   },
   {
     "id": 159,
@@ -882,7 +882,7 @@
         "price": 80
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/snacks.jpg"
   },
   {
     "id": 160,
@@ -897,7 +897,7 @@
         "price": 80
       }
     ],
-    "image": "/images/fries.jpg"
+    "image": "/images/snacks.jpg"
   },
   {
     "id": 161,
@@ -957,7 +957,7 @@
         "price": 15
       }
     ],
-    "image": "/images/coffee.jpg"
+    "image": "/images/chai.jpg"
   },
   {
     "id": 165,
@@ -972,7 +972,7 @@
         "price": 20
       }
     ],
-    "image": "/images/coffee.jpg"
+    "image": "/images/chai.jpg"
   },
   {
     "id": 166,
@@ -987,7 +987,7 @@
         "price": 20
       }
     ],
-    "image": "/images/coffee.jpg"
+    "image": "/images/chai.jpg"
   },
   {
     "id": 167,
@@ -1002,7 +1002,7 @@
         "price": 15
       }
     ],
-    "image": "/images/coffee.jpg"
+    "image": "/images/chai.jpg"
   },
   {
     "id": 168,
@@ -1017,7 +1017,7 @@
         "price": 25
       }
     ],
-    "image": "/images/coffee.jpg"
+    "image": "/images/hot-coffee.jpg"
   },
   {
     "id": 169,
@@ -1059,7 +1059,7 @@
         "price": 60
       }
     ],
-    "image": "/images/juice.jpg"
+    "image": "/images/green-juice.jpg"
   },
   {
     "id": 171,
@@ -1140,7 +1140,7 @@
         "price": 80
       }
     ],
-    "image": "/images/juice.jpg"
+    "image": "/images/red-juice.jpg"
   },
   {
     "id": 174,
@@ -1194,7 +1194,7 @@
         "price": 100
       }
     ],
-    "image": "/images/juice.jpg"
+    "image": "/images/watermelon-juice.jpg"
   },
   {
     "id": 176,
@@ -1221,7 +1221,7 @@
         "price": 140
       }
     ],
-    "image": "/images/juice.jpg"
+    "image": "/images/red-juice.jpg"
   },
   {
     "id": 177,
@@ -1248,7 +1248,7 @@
         "price": 150
       }
     ],
-    "image": "/images/juice.jpg"
+    "image": "/images/red-juice.jpg"
   },
   {
     "id": 178,
@@ -1356,7 +1356,7 @@
         "price": 80
       }
     ],
-    "image": "/images/shake.jpg"
+    "image": "/images/fruit-shake.jpg"
   },
   {
     "id": 182,
@@ -1491,7 +1491,7 @@
         "price": 100
       }
     ],
-    "image": "/images/shake.jpg"
+    "image": "/images/fruit-shake.jpg"
   },
   {
     "id": 187,
@@ -1518,7 +1518,7 @@
         "price": 100
       }
     ],
-    "image": "/images/shake.jpg"
+    "image": "/images/fruit-shake.jpg"
   },
   {
     "id": 188,
@@ -1545,7 +1545,7 @@
         "price": 120
       }
     ],
-    "image": "/images/shake.jpg"
+    "image": "/images/fruit-shake.jpg"
   },
   {
     "id": 189,
@@ -1764,7 +1764,7 @@
         "price": 80
       }
     ],
-    "image": "/images/mojito.jpg"
+    "image": "/images/green-juice.jpg"
   },
   {
     "id": 198,
@@ -1810,7 +1810,7 @@
         "price": 70
       }
     ],
-    "image": "/images/mojito.jpg"
+    "image": "/images/watermelon-juice.jpg"
   },
   {
     "id": 200,
@@ -1856,6 +1856,6 @@
         "price": 80
       }
     ],
-    "image": "/images/mojito.jpg"
+    "image": "/images/red-juice.jpg"
   }
 ]
