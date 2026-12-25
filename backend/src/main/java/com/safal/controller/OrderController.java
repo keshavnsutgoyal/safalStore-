@@ -111,7 +111,15 @@ public class OrderController {
     order.setCreatedAt(Instant.now());
     orderRepo.save(order);
 
-    String message = buildWhatsAppMessage(orderId, name, phone, lines, total, note);
+    int port = req.getServerPort();
+    String baseUrl = req.getScheme() + "://" + req.getServerName()
+        + (port <= 0
+            || (req.getScheme().equals("http") && port == 80)
+            || (req.getScheme().equals("https") && port == 443)
+            ? "" : ":" + port);
+    String receiptUrl = baseUrl + "/receipt/" + orderId;
+
+    String message = buildWhatsAppMessage(orderId, name, phone, lines, total, note, receiptUrl);
     String whatsappUrl = "https://wa.me/" + businessPhone + "?text="
         + URLEncoder.encode(message, StandardCharsets.UTF_8).replace("+", "%20");
 
@@ -119,6 +127,7 @@ public class OrderController {
         "ok", true,
         "orderId", orderId,
         "total", total,
+        "receiptUrl", receiptUrl,
         "whatsappUrl", whatsappUrl));
   }
 
@@ -128,7 +137,8 @@ public class OrderController {
       String customerPhone,
       List<CustomerOrder.OrderLine> lines,
       double total,
-      String note) {
+      String note,
+      String receiptUrl) {
     List<String> rows = new ArrayList<>();
     rows.add("Hello SAFAL · NSUT Café! Order " + orderId + ":");
     for (CustomerOrder.OrderLine l : lines) {
@@ -142,8 +152,10 @@ public class OrderController {
     rows.add("Customer phone: " + customerPhone);
     if (!note.isEmpty()) rows.add("Note: " + note);
     rows.add("");
-    rows.add("Please confirm availability, the final bill and payment details.");
-    rows.add("Payment has not been made.");
+    rows.add("Verified receipt (cannot be edited):");
+    rows.add(receiptUrl);
+    rows.add("");
+    rows.add("Please confirm availability and payment details.");
     return String.join("\n", rows);
   }
 
